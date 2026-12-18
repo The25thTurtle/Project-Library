@@ -27,19 +27,13 @@ function Book(title, author, pages, read) {
             this.read = false;
     }
     this.id = crypto.randomUUID();   
-    this.info = function() {
-        if (this.read === true) {
-            console.log(this.title+" by "+this.author+", "+this.pages+" pages, has been read");
-        }
-        else {
-            console.log(this.title+" by "+this.author+", "+this.pages+" pages, not read yet");
-        }
-    }
 }
 
 Book.prototype.toggleRead = function() {
-    
+    this.read = !this.read;
 };
+
+
 
 function addBookToLibrary(title, author, pages, read) {
 
@@ -56,7 +50,7 @@ const libraryDiv = document.createElement("div");
 document.body.append(libraryDiv);
 
 function displayBooks() {
-    
+    libraryDiv.replaceChildren();
     myLibrary.forEach((newBook) => {
         
         const bookDiv = document.createElement("div");
@@ -78,8 +72,8 @@ function displayBooks() {
 
 
         bookTitle.textContent = newBook.title;
-        bookAuthor.textContent = newBook.author;
-        bookPages.textContent = newBook.pages;
+        bookAuthor.textContent = `By: ${newBook.author}`;
+        bookPages.textContent = `${newBook.pages} pages`;
         removeButton.textContent = "Remove Book"
         if (newBook.read === true) {
             bookRead.textContent = "Has been read"
@@ -92,6 +86,11 @@ function displayBooks() {
         removeButton.addEventListener("click", function() {
             const index = myLibrary.findIndex(book => book.id === newBook.id)
             myLibrary.splice(index, 1)
+            displayBooks();
+        });
+
+        toggleButton.addEventListener("click", function() {
+            newBook.toggleRead()
             displayBooks();
         });
 
