@@ -1,0 +1,142 @@
+body {
+    background-color: rgb(180, 180, 180);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    margin: 0 auto;
+    font-size: 100px;
+    margin-bottom: 20px;
+}
+
+form {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    margin: 0 auto;
+    background-color: black;
+    height: 500px;
+    border-radius: 12px;
+    color: white;
+    gap: 20px;
+}
+
+label {
+    font-weight: bold;
+    font-style: italic;
+}
+
+input {
+    border-radius: 8px;
+    width: 300px;
+    border: none;
+    text-align: center;
+}
+
+#addBook:hover {
+    background-color: rgb(180, 180, 180);
+    color: white;
+}
+
+#addBook:active {
+    transform: scale(0.95);
+}
+
+#addBook {
+    cursor: pointer;
+    width: 200px;
+    height: 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    font-style: italic;
+    padding: 6px;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.libraryDiv {
+    padding: 20px;
+    width: 500px;
+    margin: 10px;
+    margin: 0 auto;
+}
+
+.bookDiv {
+    margin-bottom: 10px;
+    background-color: black;
+    border-radius: 12px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10;
+    height: 500px;
+}
+
+.toggleButton:hover {
+    background-color: rgb(180, 180, 180);
+}
+
+.toggleButton:active {
+    transform: scale(0.95);
+}
+
+.toggleButton {
+    cursor: pointer;
+    width: 150px;
+    height: 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    font-style: italic;
+    padding: 6px;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.removeButton:hover {
+    background-color: rgb(180, 180, 180);
+}
+
+.removeButton:active {
+    transform: scale(0.95);
+}
+
+.removeButton {
+    cursor: pointer;
+    width: 150px;
+    height: 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    font-style: italic;
+    padding: 6px;
+    margin-bottom: 10px;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.bookTitle {
+    font-size: 200%;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.bookAuthor {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.bookPages {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.bookRead {
+    font-weight: bold;
+    font-style: italic;
+}
+
